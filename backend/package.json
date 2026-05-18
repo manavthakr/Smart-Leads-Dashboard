@@ -1,0 +1,16 @@
+{
+  "name": "smart-leads-backend",
+  "version": "1.0.0",
+  "description": "Smart Leads Dashboard API - Node.js + Express + TypeScript + MongoDB",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --watch src --ext ts --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed": "ts-node src/scripts/seed.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": ["leads", "crm", "mern", "typescript"],
+  "author": "",
+  "license": "ISC"
+}
